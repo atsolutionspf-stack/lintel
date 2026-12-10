@@ -49,7 +49,7 @@ npx wrangler deploy   # publica /dist en el Worker `dintel` de Cloudflare
 | Selector de packs y ficha del pack | `src/components/Packs.tsx` |
 | Comparativa (matriz de incluido / no incluido) | `src/components/Compare.tsx`, `compareMatrix` en `src/config/packs.ts` |
 | Cómo trabajamos | `src/components/Process.tsx` (textos en `site.process`) |
-| Últimos proyectos (webs reales hechas por Dintel, con enlace) | `src/components/Projects.tsx` (textos y lista en `site.projects`) |
+| Últimos proyectos (webs reales hechas por Dintel, con enlace) | `src/components/Projects.tsx` (textos y lista en `site.projects`; capturas de portada en `public/proyectos/`, WebP 960×600) |
 | Preguntas frecuentes | `src/components/Faq.tsx` (textos en `site.faq`) |
 | Servicios adicionales: hora de mantenimiento y tarjeta de Clientia | `src/components/Maintenance.tsx` |
 | Envío del formulario (FormSubmit → correo a dintel.at@gmail.com) | `src/lib/contact.ts`, `formEndpoint` en `src/config/site.ts` |

@@ -14,6 +14,7 @@ export function Projects() {
         <ul className="projects__list">
           {t.items.map((p) => (
             <li key={p.name} className="project-card" data-reveal>
+              <img className="project-card__img" src={p.image} alt={p.imageAlt} width={960} height={600} loading="lazy" decoding="async" />
               <p className="project-card__sector">{p.sector}</p>
               <h3>{p.name}</h3>
               <p className="project-card__text">{p.text}</p>
