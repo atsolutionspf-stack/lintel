@@ -10,7 +10,7 @@ export function Faq() {
     <section id="faq" className="section faq">
       <div className="container faq__grid">
         <header className="section-head" data-reveal>
-          <SheetLabel n={6} />
+          <SheetLabel n={7} />
           <h2>{t.title}</h2>
           <p>{t.intro}</p>
           <a className="btn btn--ghost" href="#contacto">

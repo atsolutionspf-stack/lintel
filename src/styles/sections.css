@@ -1634,6 +1634,57 @@
   }
 }
 
+/* ───────── Últimos proyectos ───────── */
+
+.projects__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: var(--space-xl);
+  list-style: none;
+  padding: 0;
+}
+.project-card {
+  display: grid;
+  gap: var(--space-sm);
+  justify-items: start;
+  align-content: start;
+  padding: var(--space-xl);
+  background: var(--sheet);
+  border: 1.5px solid var(--ink);
+}
+.project-card__sector,
+.project-card__url {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+}
+.project-card__sector {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--carmine);
+}
+.project-card h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--fs-lg);
+  line-height: 1.2;
+}
+.project-card__text {
+  color: var(--muted);
+}
+.project-card__url {
+  width: 100%;
+  margin-block: var(--space-xs);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--rule-strong);
+  color: var(--blue);
+  overflow-wrap: anywhere;
+}
+@media (max-width: 560px) {
+  .project-card {
+    padding: var(--space-lg);
+  }
+}
+
 /* ───────── Mantenimiento ───────── */
 
 .maintenance {

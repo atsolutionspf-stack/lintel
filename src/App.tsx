@@ -6,6 +6,7 @@ import { Ticker } from './components/Ticker';
 import { Packs } from './components/Packs';
 import { Compare } from './components/Compare';
 import { Process } from './components/Process';
+import { Projects } from './components/Projects';
 import { Maintenance } from './components/Maintenance';
 import { Faq } from './components/Faq';
 import { Contact } from './components/Contact';
@@ -45,6 +46,7 @@ export default function App() {
         <Packs selected={pack} onSelect={setPack} onRequest={request} />
         <Compare onRequest={request} />
         <Process />
+        <Projects />
         <Maintenance onRequest={() => request('mantenimiento')} />
         <Faq />
         <Contact pack={formPack} onPackChange={setFormPack} />

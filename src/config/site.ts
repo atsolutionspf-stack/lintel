@@ -29,6 +29,7 @@ export const site = pick({
     phone: '[Teléfono de contacto]',
     nav: [
       { label: 'Packs', href: '#packs' },
+      { label: 'Proyectos', href: '#proyectos' },
       { label: 'Mantenimiento', href: '#mantenimiento' },
       { label: 'Contacto', href: '#contacto' },
     ],
@@ -117,6 +118,19 @@ export const site = pick({
       cta: 'Empezar mi web',
       note: 'Pago único · sin suscripción',
     },
+    projects: {
+      title: 'Últimos proyectos',
+      intro: 'Algunas de las webs que hemos desarrollado.',
+      cta: 'Ver la web',
+      items: [
+        {
+          name: 'Secret Spot',
+          sector: 'Restaurante · Puçol',
+          text: 'Web para un restaurante de playa: carta con alérgenos, reservas online, contacto y panel de administración, en español e inglés.',
+          url: 'https://secret-spot.pages.dev',
+        },
+      ],
+    },
     faq: {
       title: 'Preguntas frecuentes',
       intro: 'Lo que suelen preguntarnos antes de empezar. ¿Tienes otra duda? Escríbenos.',
@@ -183,6 +197,7 @@ export const site = pick({
     phone: '[Contact phone]',
     nav: [
       { label: 'Packs', href: '#packs' },
+      { label: 'Projects', href: '#proyectos' },
       { label: 'Maintenance', href: '#mantenimiento' },
       { label: 'Contact', href: '#contacto' },
     ],
@@ -270,6 +285,19 @@ export const site = pick({
       ],
       cta: 'Start my website',
       note: 'One-off payment · no subscription',
+    },
+    projects: {
+      title: 'Latest projects',
+      intro: 'Some of the websites we have built.',
+      cta: 'Visit the website',
+      items: [
+        {
+          name: 'Secret Spot',
+          sector: 'Restaurant · Puçol',
+          text: 'Website for a beach restaurant: menu with allergens, online bookings, contact and admin panel, in Spanish and English.',
+          url: 'https://secret-spot.pages.dev',
+        },
+      ],
     },
     faq: {
       title: 'Frequently asked questions',

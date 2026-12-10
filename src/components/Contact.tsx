@@ -82,7 +82,7 @@ export function Contact({ pack, onPackChange }: { pack: string; onPackChange: (p
     <section id="contacto" className="section contact">
       <div className="container contact__grid">
         <header className="section-head" data-reveal>
-          <SheetLabel n={7} />
+          <SheetLabel n={8} />
           <h2>{t.title}</h2>
           <p>{t.intro}</p>
           <p className="contact__direct">

@@ -10,7 +10,7 @@ export function Maintenance({ onRequest }: { onRequest: () => void }) {
     <section id="mantenimiento" className="section maintenance">
       <div className="container maintenance__grid">
         <header className="section-head" data-reveal>
-          <SheetLabel n={5} />
+          <SheetLabel n={6} />
           <h2>{t.title}</h2>
           <p>{t.intro}</p>
         </header>
