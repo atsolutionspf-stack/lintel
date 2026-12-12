@@ -124,6 +124,14 @@ export const site = pick({
       cta: 'Ver la web',
       items: [
         {
+          name: 'Escuela Infantil Santa Klaus',
+          sector: 'Escuela infantil · València',
+          text: 'Web para una escuela infantil de 0 a 3 años: presenta la escuela, sus aulas y el patio, recoge opiniones de familias e incluye cómo llegar y llamada directa.',
+          url: 'https://escuela-santa-klaus.ciaterbox.workers.dev',
+          image: '/proyectos/santa-klaus.webp',
+          imageAlt: 'Portada de la web de la Escuela Infantil Santa Klaus',
+        },
+        {
           name: 'GrooveKleaner',
           sector: 'Producto · Golf',
           text: 'Web de producto para accesorios de golf: presenta el limpiador de ranuras y el cepillo con depósito de agua, con demostración de uso, preguntas frecuentes y precios, en español e inglés.',
@@ -301,6 +309,14 @@ export const site = pick({
       intro: 'Some of the websites we have built.',
       cta: 'Visit the website',
       items: [
+        {
+          name: 'Escuela Infantil Santa Klaus',
+          sector: 'Nursery school · València',
+          text: 'Website for a nursery school for ages 0 to 3: it presents the school, its classrooms and playground, shares reviews from families and includes directions and one-tap calling.',
+          url: 'https://escuela-santa-klaus.ciaterbox.workers.dev',
+          image: '/proyectos/santa-klaus.webp',
+          imageAlt: 'Escuela Infantil Santa Klaus website homepage',
+        },
         {
           name: 'GrooveKleaner',
           sector: 'Product · Golf',
