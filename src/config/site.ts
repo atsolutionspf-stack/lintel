@@ -124,6 +124,14 @@ export const site = pick({
       cta: 'Ver la web',
       items: [
         {
+          name: 'GrooveKleaner',
+          sector: 'Producto · Golf',
+          text: 'Web de producto para accesorios de golf: presenta el limpiador de ranuras y el cepillo con depósito de agua, con demostración de uso, preguntas frecuentes y precios, en español e inglés.',
+          url: 'https://groovekleaner.ciaterbox.workers.dev',
+          image: '/proyectos/groovekleaner.webp',
+          imageAlt: 'Portada de la web de GrooveKleaner',
+        },
+        {
           name: 'Secret Spot',
           sector: 'Restaurante · Puçol',
           text: 'Web para un restaurante de playa: carta con alérgenos, reservas online, contacto y panel de administración, en español e inglés.',
@@ -293,6 +301,14 @@ export const site = pick({
       intro: 'Some of the websites we have built.',
       cta: 'Visit the website',
       items: [
+        {
+          name: 'GrooveKleaner',
+          sector: 'Product · Golf',
+          text: 'Product website for golf accessories: it showcases the groove cleaner and the water brush, with a how-to demo, FAQs and pricing, in Spanish and English.',
+          url: 'https://groovekleaner.ciaterbox.workers.dev',
+          image: '/proyectos/groovekleaner.webp',
+          imageAlt: 'GrooveKleaner website homepage',
+        },
         {
           name: 'Secret Spot',
           sector: 'Restaurant · Puçol',

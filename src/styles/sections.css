@@ -1646,9 +1646,10 @@
 .project-card {
   --pad: var(--space-xl);
   display: grid;
+  /* imagen · sector · nombre · texto (crece) · dirección · botón: los botones quedan alineados */
+  grid-template-rows: auto auto auto 1fr auto auto;
   gap: var(--space-sm);
   justify-items: start;
-  align-content: start;
   padding: var(--pad);
   background: var(--sheet);
   border: 1.5px solid var(--ink);
